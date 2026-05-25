@@ -1,0 +1,27 @@
+model:
+  input_channels: 1
+  time_steps: 32
+  features: 40
+  hidden_channels: 32
+  num_classes: 2
+  threshold: 1.0
+  decay: 0.25
+  adaptive_threshold: true
+
+federated:
+  rounds: 5
+  clients: 3
+  local_epochs: 2
+  batch_size: 16
+  lr: 0.001
+  momentum: 0.9
+  weight_decay: 1e-4
+  adapter_alpha: 0.5
+  client_selection: all
+
+training:
+  seed: 42
+  validation_split: 0.2
+  synthetic_clients: true
+  synthetic_samples_per_client: 128
+  save_model_path: model_checkpoint.pth
