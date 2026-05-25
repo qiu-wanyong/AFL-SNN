@@ -1,0 +1,55 @@
+{
+  "datasets": {
+    "training-a": {
+      "path": "datasets\\training-a",
+      "num_samples": 409
+    },
+    "training-b": {
+      "path": "datasets\\training-b",
+      "num_samples": 490
+    },
+    "training-c": {
+      "path": "datasets\\training-c",
+      "num_samples": 31
+    },
+    "training-d": {
+      "path": "datasets\\training-d",
+      "num_samples": 55
+    },
+    "training-e": {
+      "path": "datasets\\training-e",
+      "num_samples": 2141
+    },
+    "training-f": {
+      "path": "datasets\\training-f",
+      "num_samples": 114
+    }
+  },
+  "class_distribution": {
+    "training-a": {
+      "class": 0,
+      "count": 409
+    },
+    "training-b": {
+      "class": 0,
+      "count": 490
+    },
+    "training-c": {
+      "class": 1,
+      "count": 31
+    },
+    "training-d": {
+      "class": 1,
+      "count": 55
+    },
+    "training-e": {
+      "class": 1,
+      "count": 2141
+    },
+    "training-f": {
+      "class": 1,
+      "count": 114
+    }
+  },
+  "total_samples": 3240
+}
